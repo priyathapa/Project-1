@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Demo</title>
+</head>
+<body>
+    <h1>JavaScript Input Demo</h1>
+
+    <label>First Name:</label>
+    <input type="text" id="firstNmInput">
+
+    <br><br>
+
+    <label>Last Name:</label>
+    <input type="text" id="lastNmInput">
+    
+    <br><br>
+
+    <button onclick="displayName()">Submit</button>
+
+    <h3>Output</h3>
+
+    <p id="welcome"></p>
+
+    <script>
+        function displayName() {
+
+            const firstName =
+                document.getElementById("firstNmInput").value;
+
+            const lastName =
+                document.getElementById("lastNmInput").value;
+
+            document.getElementById("welcome").innerHTML =
+                `Welcome back, ${firstName} ${lastName}!`;
+        }
+    </script>
+
+</body>
+</html>
